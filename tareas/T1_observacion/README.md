@@ -4,7 +4,7 @@
 
 Traducir un problema territorial o biofísico en **requerimientos de observación remota** sustentados en la interacción radiación–materia, la escala del fenómeno, las capacidades de los sensores y la disponibilidad efectiva de información.
 
-La TAREA no busca identificar el sensor con la ficha técnica más atractiva, sino justificar una estrategia coherente entre:
+La TAREA busca justificar una estrategia coherente entre:
 
 `fenómeno → respuesta observable → escala → temporalidad → producto → sistema de observación`
 
