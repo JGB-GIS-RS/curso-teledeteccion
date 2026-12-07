@@ -338,24 +338,6 @@ Identificación de productos Sentinel-2, geometrías, datos auxiliares, scripts,
 
 Según las normas editoriales de la Serie Técnica de Teledetección.
 
-## Alcance de la TAREA
-
-T2-INC-001 **no exige**:
-
-- clasificación supervisada;
-- Random Forest u otros clasificadores;
-- matriz de confusión;
-- mapas LULC;
-- PCA;
-- Tasseled Cap;
-- MOLUSCE;
-- modelación predictiva;
-- delimitación oficial del área quemada;
-- estimación de hectáreas quemadas mediante un umbral arbitrario;
-- categorías de severidad transferidas sin validación.
-
-Estos procedimientos podrán mencionarse como extensiones o trabajos posteriores, pero no constituyen productos de evaluación de esta TAREA.
-
 ## Condiciones de desarrollo
 
 - Máximo dos autores por informe.

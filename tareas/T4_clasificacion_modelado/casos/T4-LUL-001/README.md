@@ -347,15 +347,6 @@ La cuantía y los criterios de asignación del bono se establecen en la [rúbric
 
 ## Alcance de la TAREA
 
-**T4-LUL-001 no exige:**
-
-- Clasificar las tres fechas.
-- Elaborar cartografía formal con todos sus elementos convencionales.
-- Preparar un informe técnico escrito adicional.
-- Desarrollar modelos de simulación o predicción de cambios.
-- Generar escenarios LULC futuros.
-- Calibrar redes neuronales o autómatas celulares en MOLUSCE.
-
 El alcance se limita a la clasificación, evaluación temática y análisis retrospectivo de dos fechas.
 
 ## Condiciones de desarrollo

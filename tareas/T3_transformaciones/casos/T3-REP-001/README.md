@@ -383,22 +383,6 @@ Identificación de productos Sentinel-2, geometrías de referencia, scripts, par
 
 Según las normas editoriales de la Serie Técnica de Teledetección.
 
-## Alcance de la TAREA
-
-T3-REP-001 **no exige**:
-
-- clasificación supervisada;
-- Random Forest u otros clasificadores;
-- muestras de entrenamiento;
-- matriz de confusión;
-- evaluación de exactitud temática;
-- mapa LULC final;
-- análisis multitemporal;
-- Tasseled Cap;
-- modelación predictiva.
-
-Estos procedimientos podrán mencionarse como extensiones o trabajos posteriores, pero no constituyen productos de evaluación de esta TAREA.
-
 ## Condiciones de desarrollo
 
 - Máximo dos autores por informe.
