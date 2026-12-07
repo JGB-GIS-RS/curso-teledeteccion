@@ -138,8 +138,6 @@ Los documentos cumplen funciones distintas y complementarias:
 - **Rúbrica:** define los criterios mediante los cuales se evalúa la calidad del trabajo.
 - **Informe técnico de referencia y base editable:** muestra cómo se materializan esas normas en un documento terminado y proporciona los estilos para redactar uno nuevo.
 
-En caso de una condición específica de una TAREA, prevalece lo indicado en su enunciado y en la rúbrica correspondiente.
-
 ## Extensión y entrega
 
 Como norma general, el informe completo tiene un máximo de **8 páginas**, incluyendo título, autores, figuras, tablas, Disponibilidad de datos y código y Referencias, salvo que el enunciado establezca explícitamente otra condición.
