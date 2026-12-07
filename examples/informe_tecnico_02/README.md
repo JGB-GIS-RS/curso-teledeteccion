@@ -142,7 +142,7 @@ Los documentos cumplen funciones distintas y complementarias:
 
 Como norma general, el informe completo tiene un máximo de **8 páginas**, incluyendo título, autores, figuras, tablas, Disponibilidad de datos y código y Referencias, salvo que el enunciado establezca explícitamente otra condición.
 
-La entrega ordinaria incluye **el PDF final y el DOCX editable del mismo informe**. Los archivos reproducibles complementarios se entregarán según lo indicado en el enunciado o en la hoja de entrega de la TAREA.
+La entrega ordinaria incluye **el PDF final y el DOCX editable del mismo informe**. Los archivos reproducibles complementarios se entregarán según las instrucciones de la TAREA.
 
 No deben modificarse arbitrariamente márgenes, tipografías, interlineados, encabezados, numeración de líneas u otros elementos editoriales para ganar espacio.
 

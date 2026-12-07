@@ -67,7 +67,7 @@ Los recursos necesarios para desarrollar T1-CAF-001 se encuentran organizados en
 
 > **Entrega:** la fecha y hora límite son las establecidas en la actividad correspondiente de **Moodle / Plataforma UQ**. Los formatos y demás condiciones se describen en [`ENTREGA_2026-2.md`](ENTREGA_2026-2.md).
 
-El estudiante deberá consultar conjuntamente el **enunciado**, la **Guía para autores**, la **rúbrica**, el **Informe técnico de referencia y base editable** y las **condiciones de entrega**: el enunciado define el problema y las evidencias específicas; la guía establece las normas científicas y editoriales comunes; la rúbrica establece los criterios de evaluación; el informe de referencia muestra la materialización del formato y proporciona los estilos de trabajo; y la hoja de entrega establece las condiciones operativas del semestre.
+Para desarrollar el informe, se deberá consultar el **enunciado**, la **Guía para autores** y la **rúbrica**, y utilizar el **Informe técnico de referencia y base editable** como modelo de formato.
 
 ## Decisiones técnicas que debe resolver el informe
 
