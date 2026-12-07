@@ -33,7 +33,7 @@ Dos son comunes a todos los equipos:
 - Sentinel-2 MSI.
 - Landsat 8/9.
 
-La tercera alternativa será seleccionada por el equipo y deberá responder a una razón técnica explícita. Podrán considerarse otras misiones satelitales, productos armonizados, sensores de mayor o menor resolución espacial, plataformas UAV u otros sistemas pasivos pertinentes.
+La tercera alternativa será seleccionada por el equipo y deberá justificarse técnicamente. Podrán considerarse otras misiones satelitales de observación óptica o productos armonizados.
 
 La alternativa adicional será evaluada por la calidad de la justificación que sustente su inclusión. Concluir que una alternativa no resulta recomendable también constituye un resultado válido si la decisión está técnicamente demostrada.
 
