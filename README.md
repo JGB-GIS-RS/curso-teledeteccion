@@ -87,11 +87,7 @@ Un producto cartográfico o computacional solo constituye evidencia cuando la se
 
 ## Reproducibilidad
 
-Los casos pueden incluir datos derivados, scripts y documentación necesaria para reproducir los análisis. Las fuentes externas deben conservar su atribución y condiciones de uso originales.
-
-Los archivos de un caso deben permitir reconstruir, hasta donde lo permitan las fuentes externas, la cadena:
-
-`datos → procesamiento → evidencia → interpretación → decisión`
+Cada caso proporciona, según corresponda, datos de apoyo, scripts y documentación. Los estudiantes deberán identificar las fuentes de los datos utilizados y documentar los procedimientos y parámetros aplicados, de modo que otra persona pueda verificar los resultados y repetir el análisis cuando disponga de los mismos datos.
 
 ## Citación y licencia
 
