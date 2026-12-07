@@ -373,8 +373,6 @@ El alcance se limita a la clasificación, evaluación temática y análisis retr
 
 ## Criterio de éxito
 
-La actividad no se considera resuelta únicamente por obtener dos raster clasificados o ejecutar una herramienta de MOLUSCE.
-
 El resultado será satisfactorio cuando exista coherencia demostrable entre:
 
 `variables espectrales + muestras + clasificación + validación + comparabilidad espacial + transiciones → interpretación del cambio`

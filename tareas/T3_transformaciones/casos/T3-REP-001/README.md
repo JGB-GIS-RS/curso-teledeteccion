@@ -415,8 +415,6 @@ Estos procedimientos podrán mencionarse como extensiones o trabajos posteriores
 
 ## Criterio de éxito
 
-La TAREA no se considera resuelta por haber calculado correctamente NDVI, NDBI o PCA.
-
 El trabajo será satisfactorio cuando exista coherencia demostrable entre:
 
 `respuesta espectral + transformación + evidencia + interpretación → selección razonada de representación`

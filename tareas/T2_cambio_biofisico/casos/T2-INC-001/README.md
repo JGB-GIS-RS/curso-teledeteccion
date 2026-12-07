@@ -370,8 +370,6 @@ Estos procedimientos podrán mencionarse como extensiones o trabajos posteriores
 
 ## Criterio de éxito
 
-La TAREA no se considera resuelta por haber calculado correctamente NBR o dNBR.
-
 El trabajo será satisfactorio cuando exista coherencia demostrable entre:
 
 `calidad de observación + fundamento espectral + comparación temporal + evidencia de cambio + sensibilidad + incertidumbre → interpretación defendible`
