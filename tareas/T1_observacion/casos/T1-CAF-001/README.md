@@ -119,7 +119,7 @@ El propósito no es reproducir una ficha técnica, sino comprender **qué dato s
 
 Si el equipo propone una estrategia multisensor, deberá establecer si los productos seleccionados pueden integrarse directamente en una misma serie temporal.
 
-La discusión deberá considerar posibles diferencias espectrales, radiométricas, espaciales, geométricas, de resolución y de geometría de observación. Cuando corresponda, deberá investigarse si existen procedimientos o productos diseñados específicamente para mejorar la comparabilidad entre las misiones consideradas.
+La discusión deberá considerar posibles diferencias espectrales, radiométricas, espaciales, geométricas, de resolución y de geometría de observación. Cuando corresponda, deberá consultarse si existen procedimientos o productos diseñados específicamente para mejorar la comparabilidad entre las misiones consideradas.
 
 ## Evidencias técnicas obligatorias
 
