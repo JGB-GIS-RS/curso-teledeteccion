@@ -215,7 +215,7 @@ Debe documentar:
 - estrategia de validación cuando corresponda;
 - métricas y criterios de decisión.
 
-No debe redactarse como un tutorial de software. Deben describirse **operaciones y decisiones**, no secuencias de menús o botones.
+Deben describirse **operaciones y decisiones**.
 
 ### 9.1. Software y herramientas
 

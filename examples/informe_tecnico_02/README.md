@@ -91,7 +91,7 @@ La información incluida debe responder a una pregunta metodológica: **¿qué c
 
 Explica las **decisiones, procedimientos y criterios reproducibles** utilizados para resolver el problema. Debe documentar parámetros, transformaciones, criterios de selección, control de calidad, procedimientos de análisis, validación y métricas cuando correspondan.
 
-No debe redactarse como un tutorial de botones o menús de software. Las subsecciones de esta sección son **específicas de cada TAREA**.
+Las subsecciones de esta sección son **específicas de cada TAREA**.
 
 ### 4. Resultados
 
