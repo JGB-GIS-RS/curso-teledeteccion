@@ -12,7 +12,7 @@ La secuencia conceptual de T3 es:
 
 `respuesta espectral → composición → índice → PCA → comparación → interpretación`
 
-La TAREA no evalúa cuántas transformaciones puede calcular el estudiante. Evalúa su capacidad para explicar **qué información conserva, resalta, combina o vuelve menos evidente cada representación y bajo qué propósito resulta útil**.
+El objetivo es explicar **qué información conserva, resalta, combina o pierde cada representación y para qué resulta útil**.
 
 ## Contenidos principales
 
@@ -23,7 +23,7 @@ La TAREA no evalúa cuántas transformaciones puede calcular el estudiante. Eval
 - control de calidad y soporte espectral;
 - comparación e interpretación de representaciones.
 
-Tasseled Cap forma parte de los contenidos del capítulo, pero **no es un requisito de la TAREA 3**. Podrá abordarse en clase o como extensión no evaluada.
+El capítulo también aborda Tasseled Cap; el caso disponible se centra en las representaciones indicadas arriba.
 
 ## Enfoque analítico
 
@@ -51,13 +51,7 @@ Caso de análisis con Sentinel-2 sobre el sector Cali–Candelaria orientado a:
 - comparación entre transformaciones dirigidas y no dirigidas;
 - interpretación de ventajas, ambigüedades y pérdidas de información.
 
-## Frontera con T4
-
-T3 no incluye clasificación supervisada, entrenamiento de modelos, matrices de confusión ni evaluación de exactitud temática.
-
-Las superficies de referencia utilizadas para firmas espectrales no constituyen muestras de entrenamiento.
-
-La clasificación, validación y modelación corresponden a T4.
+Las superficies de referencia sirven para caracterizar la respuesta espectral; las muestras de entrenamiento tienen una función diferente y se abordan en T4.
 
 ## Estado
 

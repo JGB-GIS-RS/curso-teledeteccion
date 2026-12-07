@@ -39,13 +39,13 @@ El polígono `aoi.shp` corresponde al rectángulo espacial de la malla raster.
 - **1:** píxel incluido en el dominio terrestre.
 - **0:** píxel excluido / NoData.
 
-La máscara no es una clasificación temática exclusiva de cuerpos de agua: el valor 0 también abarca otras áreas no terrestres o excluidas. Debe aplicarse con la misma geometría y en ambas fechas de clasificación.
+La máscara no es una clasificación temática exclusiva de cuerpos de agua: el valor 0 también abarca otras áreas no terrestres o excluidas. Debe aplicarse con la misma geometría en ambas fechas. Para el análisis de transiciones, se intersecta el dominio terrestre con las máscaras de calidad de las dos escenas, utilizando exclusivamente el soporte común válido.
 
 El atributo de texto `origen` del Shapefile es descriptivo y **no define el CRS**: la referencia válida es el archivo `aoi.prj`, EPSG:32618.
 
 ## Escenas Landsat que deben descargar los estudiantes
 
-Los archivos de las imágenes satelitales **no están incluidos en esta carpeta y no serán suministrados por el docente**. Cada grupo deberá localizar y descargar directamente las dos escenas correspondientes al periodo que seleccione, utilizando los identificadores y fechas que se relacionan a continuación.
+Cada grupo deberá localizar y descargar directamente las dos escenas correspondientes al periodo que seleccione, utilizando los identificadores y fechas que se relacionan a continuación.
 
 | Año | Fecha de adquisición | Identificador de escena Landsat 8 Collection 2 Level-2 |
 |---|---|---|
@@ -53,7 +53,7 @@ Los archivos de las imágenes satelitales **no están incluidos en esta carpeta 
 | 2020 | 10-feb-2020 | `LC08_L2SP_009052_20200210_20200823_02_T1` |
 | 2025 | 07-feb-2025 | `LC08_L2SP_009052_20250207_20250214_02_T1` |
 
-Cada grupo, compuesto por **dos estudiantes**, seleccionará el periodo **2015–2020** o **2020–2025** y descargará las **dos escenas** de ese periodo. No es necesario descargar las tres escenas.
+Cada grupo, compuesto por **dos estudiantes**, seleccionará el periodo **2015–2020** o **2020–2025** y descargará las **dos escenas** de ese periodo. 
 
 ## Integridad de los archivos originales
 
@@ -68,4 +68,4 @@ Los siguientes valores SHA-256 permiten comprobar la integridad tras la descarga
 - [Enunciado T4-LUL-001](../README.md)
 - [Rúbrica específica](../../../../../docs/rubricas/T4-LUL-001_rubrica.md)
 
-**Alcance:** materiales de entrada para clasificación y análisis de cambios observados. No se exige predicción ni simulación futura.
+**Alcance:** materiales de entrada para clasificación y análisis retrospectivo de cambios observados.

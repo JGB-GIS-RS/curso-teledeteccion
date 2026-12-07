@@ -22,7 +22,7 @@ El script prepara la observación común sobre la cual se desarrollará toda la 
 
 [`firmas_espectrales_gee.js`](firmas_espectrales_gee.js) · **versión 1.0**
 
-Este bloque se agrega después del script base v1.2. No selecciona geometrías por el estudiante.
+Este bloque se agrega después del script base v1.2. El estudiante selecciona y justifica las geometrías.
 
 El protocolo fija:
 
@@ -38,27 +38,11 @@ El protocolo fija:
 
 El script audita tamaño y soporte, extrae los píxeles y genera la gráfica de medianas. Los polígonos deben ser dibujados y justificados por el estudiante.
 
-Las superficies de referencia **no son muestras de entrenamiento**.
+Las superficies de referencia caracterizan la respuesta espectral.
 
-## Qué NO resuelve
+## Continuación del análisis
 
-El script no contiene una solución de la TAREA. El estudiante deberá desarrollar y documentar:
-
-- selección y justificación de las superficies de referencia;
-- interpretación de las firmas espectrales y de su dispersión;
-- NDVI;
-- NDBI;
-- PCA;
-- varianza explicada;
-- loadings;
-- interpretación de PC1–PC3;
-- comparación integradora de representaciones.
-
-Los bloques `TODO` del código señalan dónde puede continuar el análisis, pero no prescriben una única implementación.
-
-## Principio pedagógico
-
-La preparación radiométrica y geométrica se fija para que todos los grupos comparen **la misma observación**. La evaluación se concentra en la interpretación de la información espectral y en las decisiones analíticas, no en reconstruir una búsqueda de escenas que ya fue resuelta durante el diseño del caso.
+El estudiante interpreta las firmas y desarrolla NDVI, NDBI y PCA (valores propios, coeficientes de los vectores propios, varianza explicada y componentes PC1–PC3), para comparar las representaciones conforme al [enunciado](../README.md). Los bloques `TODO` facilitan la continuación del trabajo.
 
 ## Uso
 
@@ -71,4 +55,4 @@ La preparación radiométrica y geométrica se fija para que todos los grupos co
 
 ---
 
-**Estado:** versión 1.2 validada · el gránulo seleccionado presenta 100 % de cobertura válida del AOI antes de la armonización espacial y 99.9304 % en la preparación final sobre la malla común de 20 m; no constituye solución de las evidencias E2–E6.
+**Estado:** versión 1.2 validada · el gránulo seleccionado presenta 100 % de cobertura válida del AOI antes de la armonización espacial y 99,9304 % en la preparación final sobre la malla común de 20 m.

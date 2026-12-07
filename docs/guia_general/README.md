@@ -1,62 +1,27 @@
 # Guía general del curso de Teledetección
 
-Esta guía documenta la arquitectura académica del curso y la lógica de la **Serie Técnica de Teledetección**.
+El curso se organiza en cuatro TAREAS progresivas. Cada una integra fundamentos físicos, métodos de análisis y evidencia para resolver un problema técnico.
 
-## Documentos de referencia
+## Progresión formativa
 
-- [`Guía para autores · Serie Técnica de Teledetección`](guia_para_autores.md) — **versión 1.0 · norma editorial oficial**.
-- [`Informe técnico de referencia y base editable`](../../examples/informe_tecnico_02/) — ejemplo terminado y documento Word de trabajo para los informes de la Serie.
-- [`Normas editoriales`](../normas_editoriales/README.md).
-- [`Rúbricas`](../rubricas/README.md).
+| TAREA | Pregunta guía | Contenidos |
+|---|---|---|
+| [T1 · Observación](../../tareas/T1_observacion/) | ¿Cómo debe observarse el fenómeno? | Interacción radiación–materia, sensores, resoluciones, productos y estrategia de observación. |
+| [T2 · Cambio biofísico](../../tareas/T2_cambio_biofisico/) | ¿Qué información biofísica puede derivarse y cómo cambia? | Calidad de las observaciones, variables derivadas, series y composiciones temporales. |
+| [T3 · Transformaciones](../../tareas/T3_transformaciones/) | ¿Qué representación espectral facilita la interpretación? | Firmas, composiciones, índices, PCA y Tasseled Cap. |
+| [T4 · Clasificación y modelado](../../tareas/T4_clasificacion_modelado/) | ¿Cómo clasificar, validar y analizar el cambio territorial? | Clasificación LULC, validación, transiciones y, en modalidades específicas, modelación prospectiva. |
 
-## Principio formativo
+## Calibración y corrección de imágenes
 
-El curso se organiza alrededor de problemas técnicos, no de secuencias de software. La evaluación prioriza la capacidad del estudiante para formular el problema, seleccionar y comprender los datos, justificar el método, producir evidencia, reconocer incertidumbre y convertir los resultados en una decisión técnica.
+Los contenidos del capítulo 2 se aplican transversalmente. El estudiante deberá reconocer el nivel de procesamiento, la magnitud física, los factores de escala, las correcciones incorporadas y la información de calidad del producto. Cualquier procesamiento adicional deberá justificarse.
 
-## Progresión
+## Productos académicos
 
-`observar → medir el cambio → transformar e interpretar → clasificar, validar y modelar`
+T1, T2 y T3 culminan en informes técnicos de la Serie. El caso T4-LUL-001 se presenta mediante PowerPoint y productos geoespaciales.
 
-### T1 · Observación
+- [Guía para autores](guia_para_autores.md): normas comunes de los informes.
+- [Informe de referencia y base editable](../../examples/informe_tecnico_02/): modelo de formato.
+- [Normas editoriales](../normas_editoriales/).
+- [Rúbricas](../rubricas/): criterios de evaluación.
 
-Pregunta guía: **¿Cómo debe observarse el fenómeno?**
-
-Fundamentos físicos, interacción radiación–materia, sensores, resoluciones, productos y estrategia de observación.
-
-### T2 · Cambio biofísico
-
-Pregunta guía: **¿Qué información biofísica puede derivarse y cómo cambia espacial y temporalmente?**
-
-Integra control metodológico de productos y correcciones con variables derivadas, series temporales y composiciones temporales justificadas.
-
-### T3 · Transformaciones
-
-Pregunta guía: **¿Qué transformación o representación espectral caracteriza mejor las estructuras y coberturas del área estudiada?**
-
-Composiciones, firmas espectrales, índices, PCA y Tasseled Cap, con énfasis en interpretación y reducción de redundancia.
-
-### T4 · Clasificación y modelado
-
-Pregunta guía: **¿Cómo clasificar, validar y modelar el cambio territorial?**
-
-Clasificación LULC, validación independiente, análisis de transición y, cuando sea defendible, modelación prospectiva condicionada.
-
-## Capítulo 2 como requisito transversal
-
-La calibración y corrección de imágenes no se convierten en una TAREA independiente. En los trabajos posteriores el estudiante debe reconocer qué producto utiliza, su nivel de procesamiento, la magnitud física disponible, factores de escala, correcciones incorporadas y mecanismos de control de calidad.
-
-No se exige reprocesar por ritual un producto que ya incorpora las correcciones necesarias.
-
-## Informes técnicos
-
-Cada TAREA culmina en un Informe Técnico de la Serie. La estructura editorial principal es común; las subsecciones se adaptan al problema.
-
-Los informes deben separar con claridad **Resultados**, **Discusión**, **Recomendación técnica** y **Conclusiones**, documentar la reproducibilidad y declarar alcance, limitaciones e incertidumbre.
-
-El estudiante utiliza el **Informe Técnico No. 02** como base editable para conservar la configuración editorial y los estilos. Su contenido científico y sus subsecciones particulares deben sustituirse o adaptarse según el problema de cada TAREA.
-
-## Banco de casos
-
-Los casos se identifican con el esquema `TAREA–FAMILIA–NÚMERO`, por ejemplo `T1-CAF-001`. El código identifica el caso y permite controlar versiones sin incorporar territorio, sensor o periodo en el identificador.
-
-El repositorio público contiene los materiales necesarios para desarrollar y reproducir los casos. Las claves docentes, soluciones esperadas, historial de asignación y decisiones internas de rotación no forman parte del repositorio estudiantil.
+El [banco de casos](../../tareas/) reúne los enunciados y los materiales de cada TAREA.

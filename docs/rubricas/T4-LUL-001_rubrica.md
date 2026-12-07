@@ -3,12 +3,10 @@
 ## Clasificación supervisada y análisis retrospectivo de cambios LULC en Barranquilla
 
 **Curso de Teledetección · TAREA 4**  
-**Versión 1.1 · Caso de aplicación**  
+**Versión 1.2 · Caso de aplicación**  
 **Modalidad:** presentación PowerPoint y productos geoespaciales · **Grupos de dos estudiantes**.
 
 Esta rúbrica evalúa la construcción de dos clasificaciones temáticas Landsat, su validación, el análisis de cambios con MOLUSCE y la entrega de evidencia técnica verificable.
-
-La evaluación prioriza la coherencia del procedimiento y la calidad de los resultados, no la complejidad de las herramientas o el diseño formal de productos cartográficos.
 
 ## Escala de desempeño
 
@@ -45,7 +43,7 @@ La nota base se calculará así:
 
 ## 1. Selección de imágenes, periodo y dominio espacial · 10 %
 
-**Sobresaliente.** Identifica correctamente ambas escenas, sus fechas y el periodo de comparación. Aplica el AOI y un dominio terrestre común, manteniendo coherencia de extensión, resolución, referencia espacial y alineación de los raster.
+**Sobresaliente.** Identifica correctamente ambas escenas, sus fechas y el periodo de comparación. Aplica el AOI y un dominio terrestre común, manteniendo coherencia de extensión, resolución, referencia espacial y alineación de los raster. Documenta el control de calidad y el dominio válido común.
 
 **Sólido.** La preparación espacial es correcta y comparable, con omisiones menores en su documentación.
 
@@ -69,7 +67,7 @@ La nota base se calculará así:
 
 ## 3. Obtención y documentación de muestras · 12 %
 
-**Sobresaliente.** Entrega los polígonos georreferenciados de cada fecha como `entrenamiento_t1.shp` y `entrenamiento_t2.shp` (con archivos auxiliares), o sus equivalentes GeoPackage. Presenta al menos 30 polígonos por clase y fecha, distribuidos y vinculados a las categorías establecidas. Documenta las composiciones espectrales utilizadas y aporta una evidencia visual por clase.
+**Sobresaliente.** Entrega los polígonos georreferenciados de cada fecha como `entrenamiento_t1.shp` y `entrenamiento_t2.shp` (con archivos auxiliares), o sus equivalentes GeoPackage. Presenta al menos 30 polígonos por clase y fecha, distribuidos y vinculados a las categorías establecidas, con su asignación a entrenamiento o validación. Documenta las composiciones espectrales utilizadas y aporta una evidencia visual por clase.
 
 **Sólido.** Cumple los requisitos de cantidad, identificación y distribución de muestras, con defectos menores.
 
@@ -81,7 +79,7 @@ La nota base se calculará así:
 
 ## 4. Entrenamiento y calibración del clasificador · 13 %
 
-**Sobresaliente.** Entrena y aplica el clasificador para ambas fechas, documentando algoritmo, variables, kernel, parámetros aplicables y relación 70/30. Existe correspondencia entre la metodología declarada y los productos obtenidos.
+**Sobresaliente.** Entrena y aplica el clasificador para ambas fechas, documentando algoritmo, variables, kernel y parámetros aplicables. Aplica la partición 70/30 por polígonos de cada clase, con conjuntos separados y sin utilizar la validación para ajustar el clasificador.
 
 **Sólido.** El procedimiento es correcto y los parámetros principales están documentados, con omisiones menores.
 
@@ -93,13 +91,13 @@ La nota base se calculará así:
 
 ## 5. Evaluación de exactitud temática · 15 %
 
-**Sobresaliente.** Presenta matrices de confusión independientes para T1 y T2, OA, Kappa y precisiones del productor y usuario por clase. Los resultados son claros, coherentes y están correctamente asociados con cada clasificación.
+**Sobresaliente.** Presenta matrices de confusión de los productos finales T1 y T2 con los polígonos reservados para validación, OA, Kappa y exactitudes del productor y usuario por clase. Documenta la independencia respecto del entrenamiento y los eventuales refinamientos.
 
 **Sólido.** La evaluación es completa y correcta, con pequeñas deficiencias de organización o interpretación.
 
 **Aceptable.** Presenta las métricas principales, pero omite algún indicador requerido o muestra inconsistencias menores.
 
-**Insuficiente.** Falta la validación de una fecha, existen errores relevantes en las métricas o no se puede relacionar la evaluación con los raster entregados.
+**Insuficiente.** Falta la validación de una fecha, se reutilizan muestras de entrenamiento en la evaluación, existen errores relevantes en las métricas o no se puede relacionar la evaluación con los raster finales.
 
 **Sin evidencia.** No presenta evaluación temática verificable.
 
@@ -129,7 +127,7 @@ La nota base se calculará así:
 
 ## 8. Interpretación de resultados y conclusiones · 5 %
 
-**Sobresaliente.** Identifica los cambios predominantes, cuantifica su magnitud y describe su distribución espacial mediante una interpretación consistente con las superficies y transiciones obtenidas.
+**Sobresaliente.** Identifica los cambios predominantes, cuantifica su magnitud y describe su distribución espacial mediante una interpretación consistente con las superficies y transiciones obtenidas, considerando la exactitud temática de ambas fechas y las limitaciones de las clases.
 
 **Sólido.** Interpreta correctamente los principales resultados, con omisiones menores.
 
@@ -141,7 +139,7 @@ La nota base se calculará así:
 
 ## 9. Presentación y entrega de archivos geoespaciales · 5 %
 
-**Sobresaliente.** La presentación PowerPoint contiene las evidencias requeridas y mantiene una secuencia metodológica clara. Se entregan, identificados y accesibles, `stack_t1.tif`, `stack_t2.tif`, polígonos de entrenamiento de ambas fechas (Shapefile completo o GeoPackage), `lulc_t1.tif`, `lulc_t2.tif`, `cambios_t1_t2.tif` y la máscara terrestre utilizada. Los productos se organizan en las carpetas `01_datasets`, `02_muestras`, `03_clasificaciones`, `04_cambios` y `05_dominio_mascaras`, con la presentación en la carpeta principal.
+**Sobresaliente.** La presentación PowerPoint contiene las evidencias requeridas y mantiene una secuencia metodológica clara. Se entregan, identificados y accesibles, `stack_t1.tif`, `stack_t2.tif`, polígonos de ambas fechas con asignación de entrenamiento/validación (Shapefile completo o GeoPackage), `lulc_t1.tif`, `lulc_t2.tif`, `cambios_t1_t2.tif` y la máscara terrestre utilizada, con documentación del dominio válido común. Los productos se organizan en las carpetas `01_datasets`, `02_muestras`, `03_clasificaciones`, `04_cambios` y `05_dominio_mascaras`, con la presentación en la carpeta principal.
 
 **Sólido.** La presentación y los archivos están completos, con pequeñas deficiencias de organización.
 
@@ -174,15 +172,11 @@ El bono no exige predicción ni simulación con MOLUSCE y no sustituye los produ
 - **Dos estudiantes por grupo**.
 - Cada criterio se evalúa con evidencias verificables.
 - Las dos fechas deben evaluarse temáticamente de forma independiente.
-- Se utilizará la proporción 70/30 de entrenamiento/validación establecida.
-- No se exigirá cartografía formal.
-- No se calificará la cantidad de índices adicionales por sí misma.
+- La proporción 70/30 se aplicará por polígonos de cada clase y fecha, con conjuntos separados.
 - Los refinamientos manuales deberán quedar declarados.
-- La entrega de capturas de pantalla no sustituye los raster o polígonos requeridos.
-- No se exige modelación predictiva ni generación de escenarios futuros.
 - Un mismo error podrá afectar varios criterios únicamente cuando tenga consecuencias técnicas diferenciadas.
 
 ---
 
 **Caso de aplicación:** `T4-LUL-001` · Barranquilla y periferia.  
-**Versión:** 1.1.
+**Versión:** 1.2.

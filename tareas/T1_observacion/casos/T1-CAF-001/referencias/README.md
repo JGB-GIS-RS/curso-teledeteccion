@@ -1,8 +1,6 @@
 # Referencias · T1-CAF-001
 
-Esta carpeta reúne una **bibliografía de partida** para T1-CAF-001. Su función es orientar la búsqueda y aportar fuentes técnicas confiables; **no constituye una bibliografía cerrada ni entrega la respuesta del caso**. Cada equipo deberá incorporar las fuentes adicionales que requiera su tercera alternativa, su interpretación espectral y su estrategia final.
-
-El repositorio no almacena copias de artículos con restricciones de copyright. Se proporcionan referencias bibliográficas, DOI y documentación oficial.
+Esta carpeta reúne una **bibliografía de partida** para T1-CAF-001. Cada equipo deberá incorporar las fuentes adicionales que requiera su tercera alternativa, su interpretación espectral y su estrategia final.
 
 > **Alcance del curso:** aunque algunas revisiones citadas discuten sensores activos, T1-CAF-001 se desarrolla dentro del alcance de **teledetección pasiva** definido para la asignatura.
 
@@ -40,7 +38,7 @@ European Space Agency, *Copernicus Sentinel-2 MSI Level-2A BOA Reflectance Produ
 
 U.S. Geological Survey, *Landsat 8-9 Collection 2 Level 2 Science Product Guide*, LSDS-1619. Disponible en: [USGS Landsat 8-9 Collection 2 Level-2 Science Product Guide](https://www.usgs.gov/media/files/landsat-8-9-collection-2-level-2-science-product-guide).
 
-Dataset asociado: Earth Resources Observation and Science (EROS) Center, *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2*, 2020. DOI: [10.5066/P9OGBGM6](https://doi.org/10.5066/P9OGBGM6).
+Conjunto de datos asociado: Earth Resources Observation and Science (EROS) Center, *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2*, 2020. DOI: [10.5066/P9OGBGM6](https://doi.org/10.5066/P9OGBGM6).
 
 **Utilidad en T1:** documentar Surface Reflectance, Surface Temperature, bandas QA, nivel de procesamiento y características del producto Landsat empleado en la auditoría.
 
@@ -64,7 +62,7 @@ Documentación operativa: [NASA Harmonized Landsat Sentinel-2](https://hls.gsfc.
 
 ## 5. Documentación de implementación en Google Earth Engine
 
-Estas fuentes documentan los datasets y operaciones utilizadas por el script suministrado. Sirven para **reproducibilidad computacional**, pero no sustituyen literatura científica para justificar interpretaciones biofísicas.
+Estas fuentes documentan los conjuntos de datos y operaciones utilizadas por el script suministrado. Sirven para **reproducibilidad computacional**, pero no sustituyen literatura científica para justificar interpretaciones biofísicas.
 
 - Sentinel-2 SR: [`COPERNICUS/S2_SR_HARMONIZED`](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED)
 - Landsat 8 C2 L2: [`LANDSAT/LC08/C02/T1_L2`](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2)
@@ -81,9 +79,9 @@ La fuente debe elegirse según la afirmación que se quiera sustentar:
 | Especificaciones de Sentinel-2 | R3–R4 |
 | Especificaciones y procesamiento Landsat | R5 |
 | Compatibilidad e integración Landsat–Sentinel-2 | R6–R7 |
-| Dataset o función concreta usada en GEE | documentación de implementación |
+| Conjunto de datos o función concreta usada en GEE | documentación de implementación |
 
-No es correcto utilizar el catálogo de Earth Engine como única evidencia para explicar el comportamiento espectral del café, ni utilizar una revisión científica para atribuir parámetros específicos a un producto satelital cuando existe documentación oficial de la misión.
+Utilice literatura científica para explicar la respuesta espectral del café y documentación oficial para las especificaciones de misiones y productos.
 
 ---
 

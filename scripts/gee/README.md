@@ -14,3 +14,4 @@ Los scripts estrechamente vinculados con un caso se almacenan preferentemente de
 ## Casos con código publicado
 
 - [`T1-CAF-001`](../../tareas/T1_observacion/casos/T1-CAF-001/) — auditoría exploratoria de disponibilidad óptica en Quindío.
+- [`T3-REP-001`](../../tareas/T3_transformaciones/casos/T3-REP-001/scripts/) — preparación multiespectral y extracción de firmas espectrales.

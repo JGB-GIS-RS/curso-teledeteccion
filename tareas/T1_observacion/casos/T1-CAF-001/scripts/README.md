@@ -11,7 +11,7 @@ El script se ejecuta en Google Earth Engine y permite analizar, una misión por 
 - Sentinel-2 MSI mediante `COPERNICUS/S2_SR_HARMONIZED`;
 - Landsat 8/9 mediante `LANDSAT/LC08/C02/T1_L2` y `LANDSAT/LC09/C02/T1_L2`.
 
-El área de estudio corresponde al asset `users/juliangarzonb/limite_quindio`.
+El área de estudio corresponde al recurso `users/juliangarzonb/limite_quindio`. Si no dispone de acceso, descargue el [límite del Quindío](../datos/limite_quindio.geojson), conviértalo a un shapefile en WGS 84 (EPSG:4326) con QGIS, impórtelo como recurso propio de Earth Engine y ajuste `AOI_ASSET` conservando la geometría del AOI.
 
 ## Qué responde cada salida
 
@@ -21,14 +21,6 @@ El script genera tres archivos CSV por sistema de observación:
 - **`MONTHLY` — qué meses suelen ofrecer mejores o peores condiciones de observación.** Agrupa todos los eneros de 2021–2025, todos los febreros, etc.; por tanto, representa un patrón estacional agregado y no una serie continua de 60 meses.
 - **`PERIODS` — cómo cambia la disponibilidad entre años y semestres.** Presenta resultados anuales y para enero–junio y julio–diciembre de cada año.
 
-En forma resumida:
-
-```text
-INVENTORY = disponibilidad total del archivo
-MONTHLY   = patrón estacional mensual agregado
-PERIODS   = variación anual y semestral
-```
-
 ## Definición operacional de observación válida
 
 La métrica `valid_obs_*` representa el **número de fechas calendario únicas con observación válida por píxel**.
@@ -37,11 +29,11 @@ Para evitar sobreconteo en zonas donde varios gránulos o escenas coinciden el m
 
 ### Sentinel-2
 
-La máscara utiliza la banda SCL. La versión 2.2 excluye las clases 0, 1, 2, 3, 7, 8, 9, 10 y 11, y controla el footprint mediante B4. Las exclusiones de SCL 2 y SCL 7 se mantienen como parámetros configurables en el script.
+La máscara utiliza la banda SCL. La versión 2.2 excluye las clases 0, 1, 2, 3, 7, 8, 9, 10 y 11, y controla el área de cobertura mediante B4. Las exclusiones de SCL 2 y SCL 7 se mantienen como parámetros configurables en el script.
 
 ### Landsat 8/9
 
-La máscara exige que los bits 0–5 de `QA_PIXEL` sean 0, que `QA_RADSAT = 0` y que el píxel pertenezca al footprint de `SR_B4`.
+La máscara exige que los bits 0–5 de `QA_PIXEL` sean 0, que `QA_RADSAT = 0` y que el píxel pertenezca al área de cobertura de `SR_B4`.
 
 ## Escala de la auditoría
 

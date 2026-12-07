@@ -1,278 +1,93 @@
-# T1-CAF-001 · Diseño de una estrategia de observación remota para cultivos de café en el departamento del Quindío
+# T1-CAF-001 · Diseño de una estrategia de observación remota para cultivos de café en el Quindío
 
 **Serie Técnica de Teledetección · Informe Técnico No. 01**
 
-## Planteamiento del caso
+## Planteamiento y objetivo
 
-La caficultura del Quindío se desarrolla en un paisaje andino caracterizado por relieve complejo, alta heterogeneidad espacial, unidades productivas de diferentes tamaños, coexistencia con otras coberturas vegetales y una disponibilidad de observaciones ópticas condicionada por la nubosidad.
+La caficultura del Quindío se desarrolla en un paisaje andino de relieve complejo, unidades productivas de distintos tamaños, mosaicos de vegetación y disponibilidad de imágenes ópticas condicionada por la nubosidad.
 
-Se requiere diseñar una **estrategia de observación remota** que permita caracterizar y realizar seguimiento de los cultivos de café mediante teledetección pasiva.
+**Objetivo:** diseñar y justificar una estrategia de observación remota de los cultivos de café mediante el análisis de sus requerimientos de observación, respuesta espectral, escala espacial, disponibilidad temporal efectiva y características de los productos.
 
-La selección de una plataforma, sensor o producto no deberá fundamentarse exclusivamente en especificaciones nominales como resolución espacial, número de bandas o frecuencia de revisita. La pertinencia de la estrategia dependerá de la relación entre:
+### Sistemas de observación
 
-`fenómeno → respuesta observable → escala → disponibilidad temporal → sistema de observación`
-
-El problema no consiste en determinar qué sensor es “mejor”, sino en establecer qué sistema o combinación de sistemas responde de manera técnicamente consistente a las condiciones del territorio y al propósito de observación.
-
-## Desafío técnico
-
-> **¿Qué sistema o combinación de sistemas de teledetección pasiva resulta técnicamente más adecuado para caracterizar y realizar seguimiento de cultivos de café en el departamento del Quindío, considerando la observabilidad espectral del fenómeno, la escala espacial, la disponibilidad temporal efectiva y las limitaciones de los productos disponibles?**
-
-La respuesta deberá culminar en una **estrategia de observación técnicamente sustentada**. No existe una misión o sensor establecido previamente como respuesta correcta.
-
-## Objetivo
-
-**Diseñar y justificar una estrategia de observación remota para cultivos de café en el Quindío mediante el análisis integrado de los requerimientos de observación, la respuesta espectral esperada, la adecuación espacial, la disponibilidad temporal efectiva y las capacidades y limitaciones de diferentes sistemas de teledetección pasiva.**
-
-## Sistemas de observación
-
-Cada equipo deberá analizar **como mínimo tres alternativas técnicamente plausibles**.
-
-Dos son comunes a todos los equipos:
+Cada equipo analizará como mínimo tres alternativas. Dos son comunes a todos:
 
 - Sentinel-2 MSI.
 - Landsat 8/9.
 
 La tercera alternativa será seleccionada por el equipo y deberá justificarse técnicamente. Podrán considerarse otras misiones satelitales de observación óptica o productos armonizados.
 
-La alternativa adicional será evaluada por la calidad de la justificación que sustente su inclusión. Concluir que una alternativa no resulta recomendable también constituye un resultado válido si la decisión está técnicamente demostrada.
-
-## Información suministrada
-
-El caso dispone de información base para que el análisis se concentre en la toma de decisiones:
-
-- delimitación y cartografía básica del territorio de referencia;
-- información de contexto sobre el paisaje cafetero;
-- inventario de adquisiciones Sentinel-2 para 2021–2025;
-- inventario de adquisiciones Landsat 8/9 para 2021–2025;
-- estadísticas mensuales de disponibilidad;
-- estadísticas anuales y semestrales de observaciones válidas.
-
-Los datos suministrados constituyen **evidencia para ser interpretada**, no conclusiones del ejercicio.
-
 ## Materiales del caso
 
-Los recursos necesarios para desarrollar T1-CAF-001 se encuentran organizados en el repositorio:
+- [Datos y cartografía](datos/): límite departamental, inventarios de Sentinel-2 y Landsat 8/9 y estadísticas de disponibilidad 2021–2025.
+- [Diccionario de datos](datos/DICCIONARIO_DATOS.md).
+- [Script de auditoría de disponibilidad óptica y documentación](scripts/).
+- [Bibliografía de partida](referencias/).
+- [Rúbrica de T1](../../../../docs/rubricas/T1_rubrica.md).
+- [Guía para autores](../../../../docs/guia_general/guia_para_autores.md) e [Informe técnico de referencia editable](../../../../examples/informe_tecnico_02/).
+- [Condiciones de entrega](ENTREGA_2026-2.md).
 
-- [Datos, cartografía y documentación de las salidas](datos/)
-- [Límite del departamento del Quindío](datos/limite_quindio.geojson)
-- [Diccionario de datos](datos/DICCIONARIO_DATOS.md)
-- [Script de auditoría de disponibilidad óptica](scripts/auditoria_disponibilidad_optica_gee.js)
-- [Documentación del script](scripts/README.md)
-- [Bibliografía de partida](referencias/)
-- [Rúbrica de TAREA 1](../../../../docs/rubricas/T1_rubrica.md)
-- [Guía para autores](../../../../docs/guia_general/guia_para_autores.md)
-- [Informe técnico de referencia y base editable](../../../../examples/informe_tecnico_02/)
-- [Condiciones de entrega · semestre 2026-2](ENTREGA_2026-2.md)
-
-> **Entrega:** la fecha y hora límite son las establecidas en la actividad correspondiente de **Moodle / Plataforma UQ**. Los formatos y demás condiciones se describen en [`ENTREGA_2026-2.md`](ENTREGA_2026-2.md).
-
-Para desarrollar el informe, se deberá consultar el **enunciado**, la **Guía para autores** y la **rúbrica**, y utilizar el **Informe técnico de referencia y base editable** como modelo de formato.
-
-## Decisiones técnicas que debe resolver el informe
-
-### 1. ¿Qué necesita ser observado?
-
-Antes de seleccionar un sensor, el equipo deberá establecer qué propiedades del **cultivo de café** son relevantes para una estrategia de caracterización y seguimiento, diferenciando entre:
-
-`fenómeno → variable o propiedad biofísica → respuesta observable por el sensor`
-
-No deberá atribuirse a una imagen capacidad para medir directamente propiedades que solo puedan inferirse de manera indirecta.
-
-### 2. ¿Dónde se encuentra la información espectral relevante?
-
-El análisis deberá relacionar las propiedades de interés con las regiones del espectro potencialmente útiles, particularmente **VIS, NIR y SWIR**, y cuando exista justificación técnica, **TIR**.
-
-No será suficiente afirmar que una banda “sirve para vegetación”. La argumentación deberá relacionar la respuesta observada con procesos de absorción, reflexión, transmisión, pigmentos, estructura foliar, contenido de agua o temperatura, según corresponda.
-
-### 3. ¿La resolución espacial responde a la escala del problema?
-
-El estudiante deberá analizar explícitamente la relación:
-
-`estructura y tamaño del objeto ↔ tamaño del píxel`
-
-La discusión deberá considerar, cuando corresponda, tamaño de las unidades productivas, fragmentación, mosaicos de coberturas, vegetación asociada, topografía, sombras y píxeles mixtos.
-
-No se aceptará como argumento suficiente que una resolución espacial menor sea automáticamente “mejor”.
-
-### 4. ¿Con qué frecuencia puede observarse realmente el territorio?
-
-Deberá diferenciarse explícitamente entre **frecuencia nominal de revisita** y **disponibilidad efectiva de observaciones**.
-
-Los datos 2021–2025 deberán utilizarse para analizar número de adquisiciones, fechas disponibles, observaciones válidas, variabilidad interanual e intraanual, periodos favorables, periodos restrictivos y efecto de nubes y sombras.
-
-### 5. ¿Qué producto de datos resulta apropiado?
-
-Para las alternativas consideradas deberá identificarse, cuando corresponda:
-
-- misión y sensor;
-- producto y nivel de procesamiento;
-- magnitud física disponible;
-- resolución espacial, espectral, temporal y radiométrica;
-- bandas relevantes;
-- información de calidad;
-- principales correcciones incorporadas.
-
-El propósito no es reproducir una ficha técnica, sino comprender **qué dato se está utilizando y qué procesamiento recibió antes de llegar al usuario**.
-
-### 6. ¿Pueden integrarse directamente observaciones de diferentes misiones?
-
-Si el equipo propone una estrategia multisensor, deberá establecer si los productos seleccionados pueden integrarse directamente en una misma serie temporal.
-
-La discusión deberá considerar posibles diferencias espectrales, radiométricas, espaciales, geométricas, de resolución y de geometría de observación. Cuando corresponda, deberá consultarse si existen procedimientos o productos diseñados específicamente para mejorar la comparabilidad entre las misiones consideradas.
-
-## Evidencias técnicas obligatorias
+## Decisiones técnicas y evidencias
 
 ### E1. Contexto territorial
 
-Mapa técnicamente elaborado que permita comprender localización, configuración territorial, relieve cuando sea pertinente y contexto general de las áreas cafeteras.
+Elabore un mapa que permita comprender la localización, configuración territorial y contexto general de las áreas cafeteras; incluya el relieve cuando sea pertinente.
 
-### E2. Evidencia espectral
+### E2. Requerimientos de observación y evidencia espectral
 
-Al menos una figura elaborada por el equipo que permita analizar el comportamiento espectral de superficies relevantes. La información podrá provenir de bibliotecas espectrales, datos satelitales, mediciones documentadas, literatura científica u otras fuentes trazables.
+Identifique las propiedades del cultivo relevantes para su caracterización y seguimiento, distinguiendo la magnitud observada por el sensor de las propiedades biofísicas que se infieren indirectamente.
 
-### E3. Evidencia de adecuación espacial
+Relacione la respuesta espectral con procesos de absorción, reflexión, transmisión o emisión y con las regiones VIS, NIR, SWIR y, cuando exista justificación, TIR.
 
-Representación o análisis que permita sustentar la relación entre resolución espacial y escala de los **cultivos de café** considerados en el problema.
+**Evidencia:** al menos una figura elaborada por el equipo a partir de bibliotecas espectrales, datos satelitales, mediciones documentadas, literatura científica u otras fuentes trazables.
 
-### E4. Evidencia temporal
+### E3. Adecuación espacial
 
-Al menos una representación gráfica propia obtenida a partir de los datos suministrados que permita caracterizar la disponibilidad efectiva de observaciones. No se aceptará como evidencia principal una captura de pantalla de los archivos CSV.
+Analice la relación entre el tamaño de las unidades productivas y el tamaño del píxel. Considere fragmentación, mosaicos de coberturas, vegetación asociada, relieve, sombras y píxeles mixtos.
 
-### E5. Comparación de alternativas
+**Evidencia:** una representación o análisis que sustente la adecuación de los sistemas a la escala de los cultivos de café.
 
-Matriz técnica que permita contrastar, como mínimo:
+### E4. Disponibilidad temporal efectiva
 
-- capacidad espectral;
-- adecuación espacial;
-- disponibilidad temporal efectiva;
-- restricciones atmosféricas;
-- producto y nivel de procesamiento;
-- accesibilidad de los datos;
-- principales limitaciones.
+Diferencie la frecuencia nominal de revisita de la disponibilidad efectiva. Utilice los datos 2021–2025 para analizar adquisiciones brutas, fechas únicas y fechas válidas por píxel, variabilidad interanual y estacional, periodos favorables y restrictivos, y efecto de nubes y sombras.
 
-Si se utilizan puntuaciones o ponderaciones, deberán explicarse y justificarse.
+Las estadísticas suministradas representan el **departamento del Quindío**, a una escala estadística de 250 m, no exclusivamente las superficies cafeteras. El archivo MONTHLY describe el patrón mensual agregado de los cinco años.
+
+**Evidencia:** al menos un gráfico propio elaborado a partir de los datos suministrados. Para la tercera alternativa, documente la cobertura, revisita y disponibilidad de datos sobre el área y periodo de interés mediante fuentes trazables o consultas a los catálogos; distinga lo verificable de la disponibilidad potencial.
+
+### E5. Comparación de alternativas y compatibilidad
+
+Identifique para cada alternativa la misión, el sensor, el producto y nivel de procesamiento, la magnitud física disponible, las resoluciones pertinentes, las bandas, la información de calidad y las correcciones incorporadas.
+
+Si propone una estrategia multisensor, examine la comparabilidad espectral, radiométrica, espacial, geométrica y temporal de los productos. Cuando corresponda, deberá consultarse si existen procedimientos o productos diseñados específicamente para mejorar la comparabilidad entre misiones.
+
+**Evidencia:** matriz técnica que compare capacidad espectral, adecuación espacial, disponibilidad temporal efectiva, restricciones atmosféricas, producto, acceso y limitaciones. Justifique los pesos o puntuaciones si los utiliza.
 
 ## Producto técnico principal
 
-El resultado de la TAREA será una:
+**Estrategia de observación remota para cultivos de café en el Quindío.**
 
-> **Estrategia de observación remota para cultivos de café en el Quindío.**
+La estrategia establecerá el sistema principal y, si es necesario, un sistema complementario; los productos, las bandas prioritarias, la escala espacial, la estrategia temporal, el tratamiento de las restricciones atmosféricas y las condiciones de validez e incertidumbre. La selección o el descarte de alternativas se sustentará en las evidencias anteriores.
 
-La estrategia deberá establecer, como mínimo:
+## Estructura específica del informe
 
-- sistema principal recomendado;
-- sistema complementario, si resulta necesario;
-- producto o productos de datos;
-- regiones o bandas espectrales prioritarias;
-- escala espacial de aplicación;
-- estrategia temporal;
-- tratamiento de las restricciones atmosféricas;
-- condiciones bajo las cuales la estrategia es válida;
-- principales limitaciones e incertidumbres.
+Utilice la estructura común de la [Guía para autores](../../../../docs/guia_general/guia_para_autores.md). Las subsecciones de Metodología y Resultados podrán organizarse así:
 
-## Estructura del Informe Técnico No. 01
+| Metodología | Resultados |
+|---|---|
+| 3.1. Diseño de la evaluación | 4.1. Observabilidad espectral y adecuación espacial |
+| 3.2. Requerimientos de observación y análisis espectral | 4.2. Disponibilidad temporal efectiva |
+| 3.3. Evaluación de la adecuación espacial | 4.3. Comparación de alternativas |
+| 3.4. Evaluación de la disponibilidad temporal efectiva | 4.4. Estrategia de observación resultante |
+| 3.5. Comparación de sistemas | |
+| 3.6. Compatibilidad e integración (cuando corresponda) | |
 
-La estructura principal conserva la arquitectura editorial de la **Serie Técnica de Teledetección**.
+En la Discusión, interprete los compromisos entre resolución espacial y temporal, nubosidad, píxeles mixtos y complementariedad de los sistemas. Incluya una subsección de alcance e incertidumbre. La Recomendación técnica concretará la estrategia propuesta en función de las evidencias.
 
-### Resumen
+## Entrega
 
-Problema, enfoque de evaluación, alternativas consideradas, principal resultado, estrategia recomendada y limitación fundamental.
-
-### 1. Introducción
-
-Problema técnico, pertinencia de la teledetección, antecedentes estrictamente necesarios y objetivo del estudio.
-
-### 2. Área de estudio y datos
-
-#### 2.1. Área de estudio
-
-Caracterización breve del Quindío en función del problema de observación.
-
-#### 2.2. Datos
-
-Sistemas evaluados, productos, características relevantes, estadísticas de disponibilidad suministradas y fuentes complementarias.
-
-### 3. Metodología
-
-#### 3.1. Diseño de la evaluación
-
-Flujo general recomendado:
-
-`requerimientos → observabilidad espectral → adecuación espacial → disponibilidad temporal → comparación → estrategia`
-
-#### 3.2. Requerimientos de observación y análisis espectral
-
-#### 3.3. Evaluación de la adecuación espacial
-
-#### 3.4. Evaluación de la disponibilidad temporal efectiva
-
-#### 3.5. Comparación de los sistemas de observación
-
-#### 3.6. Compatibilidad e integración de observaciones
-
-Esta subsección se incluirá cuando la estrategia considere combinar diferentes misiones.
-
-### 4. Resultados
-
-#### 4.1. Observabilidad espectral y adecuación espacial
-
-#### 4.2. Disponibilidad temporal efectiva
-
-#### 4.3. Comparación de alternativas
-
-#### 4.4. Estrategia de observación resultante
-
-Los Resultados deberán presentar **qué se obtuvo**, evitando repetir el procedimiento descrito en Metodología.
-
-### 5. Discusión
-
-Interpretación de los compromisos entre resolución espacial y temporal, nubosidad, píxeles mixtos, complementariedad entre sistemas, integración de misiones y transferibilidad de la estrategia.
-
-#### 5.1. Alcance de los resultados e incertidumbre metodológica
-
-Identificación explícita de incertidumbres, restricciones de la auditoría temporal, limitaciones de escala, restricciones de los productos, supuestos realizados y aspectos que no pueden inferirse con la evidencia disponible.
-
-### 6. Recomendación técnica
-
-Debe convertir los resultados en una decisión profesional y responder: **¿qué sistema utilizaría, con qué producto, para qué escala, con qué estrategia temporal y bajo qué condiciones confiaría en la información obtenida?**
-
-### 7. Conclusiones
-
-Conclusiones derivadas directamente de los resultados y vinculadas con el objetivo.
-
-### Disponibilidad de datos y código
-
-Identificación de datos suministrados, datos externos, fuentes, scripts o procedimientos desarrollados y productos generados.
-
-### Referencias
-
-Según las normas editoriales de la Serie Técnica de Teledetección.
-
-## Condiciones de desarrollo
-
-- Máximo dos autores por informe.
-- El análisis deberá ser reproducible y las fuentes deberán quedar documentadas.
-- Figuras y tablas deberán citarse en el texto antes de su aparición.
-- Los resultados no deberán duplicarse simultáneamente en texto, figura y tabla.
-- Toda afirmación técnica relevante deberá sustentarse en datos, fundamentos físicos o literatura científica.
-- La recomendación deberá derivarse de la evidencia presentada.
-- Las limitaciones e incertidumbres deberán declararse explícitamente.
-
-Las condiciones operativas de entrega se encuentran en [`ENTREGA_2026-2.md`](ENTREGA_2026-2.md); la fecha y hora límite se fijan en **Moodle / Plataforma UQ**.
-
-## Criterio de éxito
-
-La evaluación considerará la coherencia entre:
-
-`problema + fundamento físico + escala + evidencia temporal + producto + decisión`
-
-Un informe técnicamente sólido podrá concluir que una misión es suficiente, que dos sistemas son complementarios, que una solución armonizada es conveniente, que una alternativa resulta inadecuada o que determinadas escalas no pueden resolverse satisfactoriamente mediante sensores satelitales.
-
-## Pregunta integradora final
-
-> **Si usted fuera responsable de diseñar el sistema de observación de los cultivos de café del Quindío, ¿qué información adquiriría, mediante qué sistema, con qué frecuencia y bajo qué condiciones confiaría en ella?**
+Informe técnico de máximo **8 páginas**, en PDF y DOCX, elaborado por un máximo de dos estudiantes. Consulte las [condiciones de entrega](ENTREGA_2026-2.md) y la fecha y hora límite en Moodle / Plataforma UQ.
 
 ---
 
-**Versión del caso:** 1.0 · **Estado:** listo para piloto estudiantil · semestre 2026-2.
+**Versión del caso:** 1.1 · semestre 2026-2.

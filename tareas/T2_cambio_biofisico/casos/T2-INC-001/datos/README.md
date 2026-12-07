@@ -9,7 +9,7 @@ El archivo [`aoi_analysis.geojson`](aoi_analysis.geojson) contiene el **dominio 
 - **Centro:** `[-75.36135, 4.95285]`
 - **Radio nominal:** 1000 m
 - **Sistema de referencia:** WGS 84, coordenadas geográficas longitud/latitud
-- **Área aproximada del polígono de intercambio:** 310.6 ha
+- **Área aproximada del polígono de intercambio:** 310,6 ha
 - **Geometría:** polígono derivado de un buffer geodésico de 1 km alrededor del centro del caso
 
 La geometría puede regenerarse en Google Earth Engine mediante:

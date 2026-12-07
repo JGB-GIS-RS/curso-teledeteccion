@@ -14,7 +14,7 @@ La secuencia conceptual de T2 es:
 
 `producto → control de calidad → variable/proxy → cambio → incertidumbre → interpretación`
 
-La TAREA no evalúa la capacidad de calcular índices por sí sola. Evalúa la capacidad de convertir observaciones multitemporales en **evidencia defendible de cambio**.
+El objetivo es convertir observaciones multitemporales en **evidencia defendible de cambio**.
 
 ## Líneas de trabajo
 
@@ -24,7 +24,7 @@ Puede incluir NDVI, NDMI, NBR, NDWI, SAVI, LST u otra variable técnicamente jus
 
 ### T2-B · Cambio categórico retrospectivo
 
-Puede utilizar mapas LULC existentes para estudiar persistencias, ganancias, pérdidas, transiciones y localización espacial del cambio. En esta modalidad no se exige que el estudiante clasifique las imágenes ni se realiza predicción.
+Puede utilizar mapas LULC existentes para estudiar persistencias, ganancias, pérdidas, transiciones y localización espacial del cambio. Se parte de mapas existentes para estudiar el cambio observado.
 
 ## Composiciones temporales
 
@@ -34,7 +34,7 @@ Cuando la nubosidad o la densidad de observaciones lo requieran, podrán utiliza
 
 Una composición es un estadístico temporal, no una observación instantánea. La ventana temporal, el número de observaciones válidas por píxel y las consecuencias de utilizar una composición deberán documentarse.
 
-No se forzará el uso de composiciones cuando una observación individual ofrezca mayor coherencia espacial o temporal.
+Una observación individual puede ser preferible cuando ofrece mayor coherencia espacial o temporal.
 
 ## Casos disponibles
 
@@ -48,10 +48,6 @@ Caso de análisis multitemporal con Sentinel-2 orientado a:
 - evolución POST–REC;
 - sensibilidad temporal;
 - incertidumbre y límites de interpretación.
-
-## Frontera con las demás TAREAS
-
-T2 no debe convertirse en un ejercicio de PCA/Tasseled Cap ni en una clasificación supervisada. Las transformaciones espectrales dominantes corresponden a T3; la clasificación, validación y modelación prospectiva corresponden a T4.
 
 ## Estado
 

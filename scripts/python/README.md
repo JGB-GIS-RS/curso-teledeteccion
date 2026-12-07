@@ -1,32 +1,19 @@
 # Python
 
-Esta carpeta reúne notebooks, scripts y utilidades de Python utilizados en el curso de Teledetección.
-
-## Principios de publicación
-
-- código reproducible y comentado en función del problema técnico;
-- dependencias y versiones relevantes documentadas;
-- separación clara entre entradas, procesamiento y salidas;
-- rutas relativas o parámetros configurables, evitando rutas locales personales;
-- resultados derivados acompañados por metadatos suficientes para su interpretación.
-
-Los scripts específicos de un caso podrán permanecer dentro de la carpeta del propio caso cuando ello mejore la trazabilidad.
+Notebooks docentes de teledetección con Landsat 9.
 
 ## Notebooks disponibles
 
-Los notebooks publicados en esta carpeta siguen una secuencia docente orientada a reconstruir explícitamente procesos radiométricos y térmicos con imágenes Landsat 9.
+| Notebook | Propósito | Ejecución |
+| --- | --- | --- |
+| [000 · Corrección atmosférica DOS1](000_2026_RS_L9_DOS1_GEE.ipynb) | Reflectancia óptica a partir de Landsat 9 mediante DOS1 y Google Earth Engine. | [Colab](https://colab.research.google.com/github/JGB-GIS-RS/curso-teledeteccion/blob/main/scripts/python/000_2026_RS_L9_DOS1_GEE.ipynb) |
+| [001 · Temperatura superficial mediante RTE](001_2026_RS_L9_LST_RTE.ipynb) | Estimación de LST mediante radiancia térmica, emisividad, parámetros atmosféricos y ecuación de transferencia radiativa. | [Colab](https://colab.research.google.com/github/JGB-GIS-RS/curso-teledeteccion/blob/main/scripts/python/001_2026_RS_L9_LST_RTE.ipynb) |
+| [002 · Índices espectrales](002_2026_RS_L9_SPECTRAL_INDICES.ipynb) | Cálculo e interpretación de índices espectrales, incluido NDVI y NDBI, y exploración de umbrales. | [Colab](https://colab.research.google.com/github/JGB-GIS-RS/curso-teledeteccion/blob/main/scripts/python/002_2026_RS_L9_SPECTRAL_INDICES.ipynb) |
 
-### 000 · Landsat 9 · Corrección atmosférica DOS1
+## Antes de ejecutar
 
-- [`000_2026_RS_L9_DOS1_GEE.ipynb`](000_2026_RS_L9_DOS1_GEE.ipynb) — implementación docente y reproducible del método Dark Object Subtraction (DOS1) con Google Colab y Google Earth Engine.
-- [Abrir en Google Colab](https://colab.research.google.com/github/JGB-GIS-RS/remote-sensing-course/blob/main/scripts/python/000_2026_RS_L9_DOS1_GEE.ipynb)
+- En 000, configure el proyecto de Google Earth Engine y verifique el acceso a las geometrías de Barranquilla y de objetos oscuros. Si no dispone de los recursos originales, utilice geometrías equivalentes documentadas.
+- 001 y 002 requieren los archivos de entrada en Google Drive. Ajuste las rutas del notebook a la ubicación de los datos suministrados para la práctica; 002 utiliza el archivo `L9_DOS1_reflectance.tif`.
+- Documente las dependencias, los parámetros, las fuentes de datos y las salidas utilizadas.
 
-### 001 · Landsat 9 · Temperatura superficial mediante RTE
-
-- [`001_2026_RS_L9_LST_RTE.ipynb`](001_2026_RS_L9_LST_RTE.ipynb) — estimación de temperatura superficial terrestre (LST) mediante radiancia térmica, emisividad derivada de NDVI y fracción de vegetación, parámetros atmosféricos auxiliares, ecuación de transferencia radiativa (RTE) e inversión de Planck.
-- [Abrir en Google Colab](https://colab.research.google.com/github/JGB-GIS-RS/remote-sensing-course/blob/main/scripts/python/001_2026_RS_L9_LST_RTE.ipynb)
-
-## Secuencia conceptual
-
-`000 · DOS1` → reflectancia óptica corregida  
-`001 · LST/RTE` → emisividad + atmósfera + radiancia térmica → temperatura superficial
+Los scripts específicos de cada caso se encuentran junto a sus enunciados.

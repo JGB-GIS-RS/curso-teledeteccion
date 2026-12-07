@@ -2,20 +2,18 @@
 
 ## Transformaciones y estructura espectral
 
-**Serie Técnica de Teledetección · Versión 1.1**
+**Serie Técnica de Teledetección · Versión 1.2**
 
 Esta rúbrica evalúa la calidad de las decisiones técnicas, la comprensión de la respuesta espectral, la interpretación de transformaciones dirigidas y no dirigidas y la capacidad para comparar representaciones sin confundir procesamiento con significado físico.
-
-No se califican secuencias de software, cantidad de índices, cantidad de componentes ni sofisticación de herramientas por sí mismas.
 
 ## Escala de desempeño
 
 | Nivel | Rango | Significado general |
 |---|---:|---|
-| Sobresaliente | 4.5–5.0 | Análisis riguroso, integrado, sustentado y crítico. |
-| Sólido | 3.8–4.4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
-| Aceptable | 3.0–3.7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
-| Insuficiente | 1.0–2.9 | Evidencia incompleta, errores conceptuales o interpretaciones débilmente justificadas. |
+| Sobresaliente | 4,5–5,0 | Análisis riguroso, integrado, sustentado y crítico. |
+| Sólido | 3,8–4,4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
+| Aceptable | 3,0–3,7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
+| Insuficiente | 1,0–2,9 | Evidencia incompleta, errores conceptuales o interpretaciones débilmente justificadas. |
 | Sin evidencia | 0 | El criterio no fue abordado o no existe evidencia verificable. |
 
 ## Ponderación
@@ -72,7 +70,7 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## 3. Firmas espectrales y respuesta de superficies · 12 %
 
-**Sobresaliente.** Documenta cuatro polígonos homogéneos y reproducibles para cada uno de los cuatro tipos de superficie, seleccionados antes de NDVI/NDBI/PCA y sin circularidad. Controla su soporte espacial, utiliza la misma malla de 20 m del análisis y caracteriza las firmas mediante mediana y P25–P75. Explica contrastes, dispersiones y solapamientos en VIS, red-edge, NIR y SWIR y conecta esas respuestas con las transformaciones posteriores sin convertir las superficies en clases de entrenamiento.
+**Sobresaliente.** Documenta cuatro polígonos homogéneos y reproducibles para cada uno de los cuatro tipos de superficie, seleccionados antes de NDVI/NDBI/PCA y sin circularidad. Controla su soporte espacial, utiliza la misma malla de 20 m del análisis y caracteriza las firmas mediante mediana y P25–P75 de los píxeles agrupados por tipo de superficie. Explica contrastes, dispersiones y solapamientos en VIS, borde rojo, NIR y SWIR y conecta esas respuestas con las transformaciones posteriores sin convertir las superficies en clases de entrenamiento.
 
 **Sólido.** Las 16 superficies están adecuadamente documentadas, las firmas y su dispersión son técnicamente correctas y se reconocen los principales contrastes y confusiones, con limitaciones menores de distribución espacial o profundidad interpretativa.
 
@@ -114,7 +112,7 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## 6. Implementación y estructura del PCA · 15 %
 
-**Sobresaliente.** Ejecuta PCA sobre B2, B3, B4, B5, B6, B7, B8A, B11 y B12 en reflectancia superficial, malla común de 20 m, máscara común y bandas centradas. Utiliza matriz de covarianza, documenta eigenvalues/eigenvectors y reporta correctamente varianza explicada y acumulada.
+**Sobresaliente.** Ejecuta PCA sobre B2, B3, B4, B5, B6, B7, B8A, B11 y B12 en reflectancia superficial, malla común de 20 m, máscara común y bandas centradas. Utiliza matriz de covarianza, documenta valores y vectores propios y reporta correctamente varianza explicada y acumulada.
 
 **Sólido.** El PCA está correctamente implementado y documentado, con pequeñas omisiones que no alteran la solución ni su interpretación.
 
@@ -128,13 +126,13 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## 7. Interpretación de componentes principales · 10 %
 
-**Sobresaliente.** Interpreta PC1, PC2 y PC3 mediante loadings, patrones espaciales, firmas y comparación con bandas/índices. Reconoce que PCA maximiza varianza y que el signo de los eigenvectors es arbitrario. Evita asignar significados biofísicos automáticos.
+**Sobresaliente.** Interpreta PC1, PC2 y PC3 mediante coeficientes de los vectores propios, patrones espaciales, firmas y comparación con bandas/índices. Reconoce que PCA maximiza varianza y que el signo de los vectores propios es arbitrario. Evita asignar significados biofísicos automáticos.
 
-**Sólido.** La interpretación de PC1–PC3 es coherente y sustentada principalmente en loadings y distribución espacial, con limitaciones menores de integración.
+**Sólido.** La interpretación de PC1–PC3 es coherente y sustentada principalmente en coeficientes de los vectores propios y distribución espacial, con limitaciones menores de integración.
 
-**Aceptable.** Relaciona componentes con patrones plausibles, pero la argumentación depende demasiado de apariencia visual o utiliza loadings de forma superficial.
+**Aceptable.** Relaciona componentes con patrones plausibles, pero la argumentación depende demasiado de apariencia visual o utiliza coeficientes de los vectores propios de forma superficial.
 
-**Insuficiente.** Afirma que un componente «es» vegetación, urbano u otra cobertura sin evidencia; interpreta el signo como propiedad física absoluta o ignora los loadings.
+**Insuficiente.** Afirma que un componente «es» vegetación, urbano u otra cobertura sin evidencia; interpreta el signo como propiedad física absoluta o ignora los coeficientes de los vectores propios.
 
 **Sin evidencia.** No existe interpretación técnica de los componentes.
 
@@ -184,9 +182,6 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## Reglas de aplicación
 
-- La calidad gráfica no compensa errores conceptuales o metodológicos.
-- La selección de software no constituye criterio de mérito.
-- No se premia la inclusión de índices adicionales por sí misma.
 - NDVI y NDBI deben mantenerse como variables continuas salvo que exista una justificación externa independiente para otra representación.
 - Las superficies de referencia sirven para análisis espectral y no deben convertirse en un ejercicio encubierto de clasificación.
 - La selección de superficies de referencia debe preceder al cálculo de NDVI, NDBI y PCA; no es válido seleccionar polígonos a partir de esos productos derivados.

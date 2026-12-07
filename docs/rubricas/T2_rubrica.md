@@ -2,18 +2,18 @@
 
 ## Cambio espectral y recuperación postincendio
 
-**Serie Técnica de Teledetección · Versión 1.0**
+**Serie Técnica de Teledetección · Versión 1.1**
 
-Esta rúbrica evalúa la calidad de las decisiones técnicas, la solidez de la evidencia y la coherencia entre calidad de observación, fundamento espectral, análisis temporal, interpretación e incertidumbre. No se califican secuencias de software, cantidad de mapas ni sofisticación de herramientas por sí mismas.
+Esta rúbrica evalúa la calidad de las decisiones técnicas, la solidez de la evidencia y la coherencia entre calidad de observación, fundamento espectral, análisis temporal, interpretación e incertidumbre.
 
 ## Escala de desempeño
 
 | Nivel | Rango | Significado general |
 |---|---:|---|
-| Sobresaliente | 4.5–5.0 | Análisis riguroso, integrado, sustentado y crítico. |
-| Sólido | 3.8–4.4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
-| Aceptable | 3.0–3.7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
-| Insuficiente | 1.0–2.9 | Evidencia incompleta, errores conceptuales o inferencias débilmente justificadas. |
+| Sobresaliente | 4,5–5,0 | Análisis riguroso, integrado, sustentado y crítico. |
+| Sólido | 3,8–4,4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
+| Aceptable | 3,0–3,7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
+| Insuficiente | 1,0–2,9 | Evidencia incompleta, errores conceptuales o inferencias débilmente justificadas. |
 | Sin evidencia | 0 | El criterio no fue abordado o no existe evidencia verificable. |
 
 ## Ponderación
@@ -126,7 +126,7 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## 7. Discusión, robustez e incertidumbre · 10 %
 
-**Sobresaliente.** Evalúa explícitamente la sensibilidad temporal mediante REC-SENS y determina si signo, magnitud y patrón espacial se mantienen en los sectores de mayor perturbación. Integra soporte observacional, estacionalidad, humedad, topografía, sombras y heterogeneidad de cobertura. Diferencia claramente incertidumbre de observación, incertidumbre temporal e incertidumbre interpretativa.
+**Sobresaliente.** Evalúa la sensibilidad temporal mediante REC-SENS sobre la máscara común de los cuatro estados y los mismos subconjuntos de perturbación; determina si signo, magnitud y patrón espacial se mantienen en los sectores de mayor perturbación. Integra soporte observacional, estacionalidad, humedad, topografía, sombras y heterogeneidad de cobertura. Diferencia claramente incertidumbre de observación, incertidumbre temporal e incertidumbre interpretativa.
 
 **Sólido.** La sensibilidad temporal está correctamente evaluada y las principales fuentes de incertidumbre son discutidas, aunque alguna implicación o prueba podría profundizarse.
 
@@ -184,11 +184,8 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## Reglas de aplicación
 
-- La calidad gráfica no compensa errores conceptuales o metodológicos.
-- La selección de software no constituye criterio de mérito.
 - Reconocer correctamente una limitación observacional constituye una buena decisión metodológica.
-- La ausencia de un producto 2025 wall-to-wall no constituye una deficiencia cuando está correctamente demostrada.
-- No se premia la aplicación de umbrales de severidad por sí misma.
+- La ausencia de un producto 2025 con cobertura espacial completa no constituye una deficiencia cuando está correctamente demostrada.
 - La transferencia de clases o umbrales desarrollados para otros ecosistemas requiere validación independiente.
 - Un mismo error puede afectar más de un criterio solo cuando produce consecuencias técnicas distintas.
 - Se evaluará la coherencia entre evidencia e interpretación, no la coincidencia con una respuesta predeterminada.

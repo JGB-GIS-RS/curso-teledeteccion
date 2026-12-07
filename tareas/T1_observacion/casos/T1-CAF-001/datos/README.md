@@ -12,14 +12,6 @@ El script produce tres tipos de salida por sistema de observación:
 - **`MONTHLY` — qué meses suelen ofrecer mejores o peores condiciones de observación.** Agrupa todos los eneros de 2021–2025, todos los febreros, etc.; representa un patrón estacional agregado.
 - **`PERIODS` — cómo cambia la disponibilidad entre años y semestres.** Presenta resultados anuales y para enero–junio y julio–diciembre de cada año.
 
-En forma resumida:
-
-```text
-INVENTORY = disponibilidad total del archivo
-MONTHLY   = patrón estacional mensual agregado
-PERIODS   = variación anual y semestral
-```
-
 ## Archivos disponibles
 
 ### Cartografía del área de estudio
@@ -94,7 +86,7 @@ Los resultados se generan mediante Google Earth Engine a partir de:
 
 ## Uso en T1-CAF-001
 
-Los archivos se suministran como **evidencia para análisis**, no como conclusiones. El estudiante deberá relacionar la disponibilidad temporal observada con la escala del problema, las características del sistema de observación, las restricciones atmosféricas y la estrategia final recomendada.
+Los archivos aportan evidencia sobre la disponibilidad en todo el departamento; para inferencias específicas sobre zonas cafeteras se necesitarían datos espaciales de los cultivos. El estudiante deberá relacionar la disponibilidad temporal observada con la escala del problema, las características del sistema de observación, las restricciones atmosféricas y la estrategia final recomendada.
 
 ---
 

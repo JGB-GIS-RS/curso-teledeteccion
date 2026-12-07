@@ -2,18 +2,18 @@
 
 ## Diseño de una estrategia de observación remota
 
-**Serie Técnica de Teledetección · Versión 1.0**
+**Serie Técnica de Teledetección · Versión 1.1**
 
-Esta rúbrica evalúa la calidad de las decisiones técnicas, la solidez de la evidencia y la coherencia entre problema, fundamentos físicos, datos, análisis y recomendación. No se califican secuencias de software, cantidad de productos ni sofisticación de las herramientas por sí mismas.
+Esta rúbrica evalúa la calidad de las decisiones técnicas, la solidez de la evidencia y la coherencia entre problema, fundamentos físicos, datos, análisis y recomendación.
 
 ## Escala de desempeño
 
 | Nivel | Rango | Significado general |
 |---|---:|---|
-| Sobresaliente | 4.5–5.0 | Decisión rigurosa, integrada, sustentada y crítica. |
-| Sólido | 3.8–4.4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
-| Aceptable | 3.0–3.7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
-| Insuficiente | 1.0–2.9 | Evidencia incompleta, errores conceptuales o decisiones débilmente justificadas. |
+| Sobresaliente | 4,5–5,0 | Decisión rigurosa, integrada, sustentada y crítica. |
+| Sólido | 3,8–4,4 | Trabajo correcto y bien sustentado, con limitaciones menores. |
+| Aceptable | 3,0–3,7 | Cumple lo esencial, pero presenta debilidades de profundidad, integración o justificación. |
+| Insuficiente | 1,0–2,9 | Evidencia incompleta, errores conceptuales o decisiones débilmente justificadas. |
 | Sin evidencia | 0 | El criterio no fue abordado o no existe evidencia verificable. |
 
 ## Ponderación
@@ -84,7 +84,7 @@ Cada criterio se califica en escala de 0 a 5.
 
 ## 4. Disponibilidad temporal efectiva · 15 %
 
-**Sobresaliente.** Distingue claramente frecuencia nominal de revisita y disponibilidad efectiva. Analiza correctamente la evidencia 2021–2025, identifica patrones interanuales e intraanuales, reconoce periodos favorables y restrictivos y traduce dichos resultados en decisiones sobre frecuencia, ventana temporal y confiabilidad del seguimiento. Diferencia adecuadamente adquisiciones brutas, fechas únicas y observaciones válidas y reconoce las limitaciones de la auditoría suministrada.
+**Sobresaliente.** Distingue claramente frecuencia nominal de revisita y disponibilidad efectiva. Analiza correctamente la evidencia 2021–2025, identifica patrones interanuales e intraanuales, reconoce periodos favorables y restrictivos y traduce dichos resultados en decisiones sobre frecuencia, ventana temporal y confiabilidad del seguimiento. Diferencia adecuadamente adquisiciones brutas, fechas únicas y observaciones válidas y reconoce que la auditoría representa el departamento, no exclusivamente cultivos de café. Distingue la disponibilidad verificada de la potencial de la tercera alternativa.
 
 **Sólido.** Interpreta correctamente la disponibilidad efectiva y utiliza los datos suministrados para comparar años, periodos o sensores. Relaciona los resultados con la estrategia temporal, aunque alguna implicación o limitación metodológica podría desarrollarse mejor.
 
@@ -188,8 +188,5 @@ Cada criterio se califica en escala de 0 a 5.
 - Una alternativa puede ser descartada y aun así recibir máxima valoración si el descarte está técnicamente demostrado.
 - La ausencia de una evidencia obligatoria afecta el criterio correspondiente; no se aplicarán penalizaciones globales adicionales por el mismo hecho.
 - Un mismo error puede tener consecuencias en varios criterios únicamente cuando produce efectos técnicamente distintos. Por ejemplo, ignorar la nubosidad puede afectar tanto el análisis temporal como la estrategia final, pero no debe penalizarse repetidamente por una misma deficiencia editorial.
-- La calidad gráfica no compensa errores conceptuales o metodológicos.
-- La selección de software no constituye criterio de mérito.
-- Se evaluará la coherencia entre evidencia y decisión, no la coincidencia con una respuesta predeterminada.
 
 **Caso piloto de referencia:** `T1-CAF-001` · Cultivos de café del Quindío.

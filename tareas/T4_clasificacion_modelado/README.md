@@ -12,7 +12,7 @@ T4 integra clasificación temática, validación independiente, análisis de cam
 
 `datos → muestras → clasificador → mapa LULC → validación → análisis de cambio`
 
-El estudiante deberá justificar nomenclatura de clases, diseño de entrenamiento, algoritmo, datos de referencia y estrategia de validación. La evaluación no se limitará a la precisión global: deberán analizarse errores por clase, omisión/comisión y fuentes de incertidumbre.
+El estudiante deberá justificar nomenclatura de clases, diseño de entrenamiento, algoritmo, datos de referencia y estrategia de validación. La evaluación incluirá la exactitud global, los errores de omisión y comisión por clase y las fuentes de incertidumbre.
 
 ## Cambio territorial
 
@@ -20,7 +20,7 @@ Con mapas LULC de dos tiempos conocidos pueden evaluarse persistencias, ganancia
 
 ## Modelación prospectiva
 
-Cuando se utilice MOLUSCE u otro esquema predictivo, la predicción deberá validarse retrospectivamente antes de proyectar escenarios futuros. Una estructura defendible es:
+Cuando se utilice MOLUSCE u otro esquema para modelación prospectiva, la predicción deberá validarse retrospectivamente antes de proyectar escenarios futuros. Una estructura defendible es:
 
 `LULC(t1) + LULC(t2) → LULC_pred(t3)`
 
@@ -28,11 +28,11 @@ seguida de comparación contra `LULC_obs(t3)`.
 
 Solo si el modelo reproduce razonablemente el estado conocido se justificará una proyección posterior. Un resultado técnicamente válido puede ser concluir que la predicción futura **no está suficientemente respaldada**.
 
-Los mapas futuros se interpretarán como simulaciones condicionadas o escenarios plausibles, no como certeza territorial.
+Los mapas futuros se interpretarán como escenarios condicionados por el modelo y sus supuestos.
 
 ## Modalidades de desarrollo
 
-T4 podrá incorporar, en su versión final, modalidades diferenciadas de desafío —Réplica, Extensión, Caso nuevo y Desafío avanzado—. Su relación con la calificación se definirá conjuntamente con la rúbrica oficial.
+Las modalidades de mayor alcance (Réplica, Extensión, Caso nuevo y Desafío avanzado) se encuentran en desarrollo.
 
 ## Casos disponibles
 
