@@ -30,7 +30,7 @@ El título debe identificar el problema y, cuando resulte pertinente, la variabl
 
 Los nombres y correos institucionales se presentan sin títulos académicos.
 
-El **Resumen** será autosuficiente; se recomiendan **150–200 palabras** que sinteticen el objetivo, los datos y el método, los resultados principales y la conclusión o decisión técnica. Evite antecedentes extensos, citas innecesarias y afirmaciones ajenas al análisis. Defina las siglas no universales que utilice.
+En el **Resumen** se recomiendan **150–200 palabras** que sinteticen el objetivo, los datos y el método, los resultados principales y la conclusión o decisión técnica. Evite antecedentes extensos, citas innecesarias y afirmaciones ajenas al análisis. Defina las siglas no universales que utilice.
 
 Incluya normalmente **4–6 palabras clave** representativas del contenido técnico.
 
