@@ -8,7 +8,7 @@ Incorpore los elementos que requieran el propósito y la escala del mapa:
 
 - área de estudio y referencias espaciales identificables;
 - escala gráfica con unidades apropiadas;
-- orientación cuando sea necesaria;
+- Dirección norte;
 - sistema de referencia de coordenadas (CRS), con código EPSG cuando esté disponible;
 - mapa de localización cuando el área no resulte reconocible para un lector externo.
 
@@ -25,7 +25,7 @@ La variable principal debe dominar visualmente sobre la información de contexto
 
 ## 4. Integración en el informe
 
-El mapa se presenta como figura numerada, sin cajetín formal. Su pie de figura identifica el fenómeno, el área, la fecha o periodo y, cuando corresponda, las fuentes, el CRS, la resolución espacial y el procesamiento relevante. Esta información también puede documentarse en la metodología cuando resulte más claro. Evite duplicar el título del pie de figura dentro del mapa.
+El mapa se presenta como figura numerada, sin rótulo formal. Su pie de figura identifica el fenómeno, el área, la fecha o periodo y, cuando corresponda, las fuentes, el CRS, la resolución espacial y el procesamiento relevante. Esta información también puede documentarse en la metodología cuando resulte más claro. Evite duplicar el título del pie de figura dentro del mapa.
 
 ## 5. Calidad gráfica
 
