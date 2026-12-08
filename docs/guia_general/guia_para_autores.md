@@ -73,7 +73,7 @@ Formule una decisión profesional específica y operativa derivada de los result
 
 ### 7. Conclusiones
 
-Responda directamente al objetivo mediante los hallazgos principales y sus condiciones de validez. No introduzca resultados ni referencias nuevas.
+Responda directamente al objetivo mediante los hallazgos principales y sus condiciones de validez.
 
 ### Disponibilidad de datos y código
 
