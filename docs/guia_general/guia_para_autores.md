@@ -133,7 +133,7 @@ Debe declararse su uso cuando contribuya sustancialmente a la generación o refo
 
 La corrección ortográfica, la búsqueda de sinónimos y los ajustes tipográficos sin aportes intelectuales sustantivos no requieren declaración.
 
-No se admite presentar evidencia empírica inexistente o generada artificialmente como observación real, utilizar referencias inventadas, incorporar resultados sin verificar ni presentar interpretaciones que los autores no puedan defender. Estas disposiciones complementan las normas institucionales de integridad académica.
+No se admite presentar evidencia empírica inexistente o generada artificialmente como observación real, utilizar referencias inventadas, incorporar resultados sin verificar ni presentar interpretaciones que los autores no puedan defender. Esto será causal de nota 0,0. 
 
 ## 8. Entrega y lista de verificación
 
